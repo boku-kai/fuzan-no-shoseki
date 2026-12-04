@@ -1,0 +1,66 @@
+{
+ "id": "w052",
+ "repo": "fuzan-no-shoseki",
+ "repository": "https://github.com/boku-kai/fuzan-no-shoseki",
+ "title": "傅山の書跡",
+ "writer": "傅山",
+ "script": "",
+ "era": "明・清",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Calligraphy_of_Fu_Shan.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Calligraphy_of_Fu_Shan.png",
+   "width": 312,
+   "height": 1232,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "Internet",
+   "description": "Calligraphy of Fu Shan",
+   "date": "2014-05-12 01:58:49"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%82%85%E5%B1%B1%E8%8D%89%E4%B9%A6%E4%B8%B4%E5%B8%96%E8%BD%B4.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/d/d1/%E5%82%85%E5%B1%B1%E8%8D%89%E4%B9%A6%E4%B8%B4%E5%B8%96%E8%BD%B4.png",
+   "width": 1232,
+   "height": 4798,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=eab4f9517c0c4b63946a34bda4a915c6",
+   "description": "",
+   "date": ""
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w052",
+   "title": "傅山の書跡 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%82%85%E5%B1%B1%E8%8D%89%E4%B9%A6%E4%B8%B4%E5%B8%96%E8%BD%B4.png",
+   "credit": "Wikimedia Commons 「傅山草书临帖轴.png」 / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w052/images/001.jpg",
+     "thumb": "books/cm-w052/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1232,
+     "height": 4798,
+     "rect": [
+      40,
+      20,
+      1160,
+      4770
+     ]
+    }
+   ]
+  }
+ ]
+}
